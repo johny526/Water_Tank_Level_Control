@@ -1,0 +1,20 @@
+WATER TANK LEVEL CONTROL – SIMULATION RESULTS
+
+Controller: PID
+
+Controller Parameters:
+Kp = 2.0
+Ki = 1.0
+Kd = 0.5
+Derivative Filter (N) = 10
+
+Simulation Results:
+Desired Water Level = 1.0 m
+Final Water Level = 1.0000 m
+Rise Time (10–90%) = 1.492 s
+Settling Time (2%) = 2.543 s
+Percentage Overshoot = 0.526%
+Steady-State Error = 0.000000 m
+
+Conclusion:
+The PID controller achieves the desired water level with negligible overshoot and zero steady-state error in the reported simulation.
